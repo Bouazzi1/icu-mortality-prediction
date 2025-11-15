@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.venv2
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Models (fichiers volumineux)
+*.pkl
+*.pth
+*.h5
+*.hdf5
+*.joblib
+
+# Data (base de données MIMIC-IV volumineuse)
+mimic-iv-3.1/
+*.csv
+data/
+raw_data/
+
+# Chapitres et documentation rapport (ne pas publier)
+chapitre*.md
+bibliographie.md
+conclusion.md
+RESUME_*.md
+GUIDE_*.md
+*.pdf
+
+# Images et captures d'écran
+*.png
+*.PNG
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+screenshots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+logs/
